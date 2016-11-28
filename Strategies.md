@@ -24,8 +24,7 @@ This signifies that although the user was successfully authenticated,
 the authenticated user needs to be serialized into another format for
 the entire authentication flow to be considered complete.
 
-For example, you usually need to save a user's ID after authentication,
-so rather than
+For example, you usually need to save a user's ID after authentication.
 
 ```dart
 import 'package:angel_auth/angel_auth.dart';
@@ -33,7 +32,10 @@ import 'package:angel_auth/angel_auth.dart';
 class MyStrategy implements AuthStrategy {
   @override
   authenticate(req, res, [opts]) async {
-    
+    final user =
+      await login(req.body['username'], req.body['password']);
+
+    return user != null ? user : false;
   }
 }
 ```
