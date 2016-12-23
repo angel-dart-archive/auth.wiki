@@ -2,4 +2,4 @@
 * [Strategies](https://github.com/angel-dart/auth/wiki/Strategies)
   * [Local](https://github.com/angel-dart/auth/wiki/Local-Auth)
   * [Google OAuth2](https://github.com/angel-dart/auth_google)
-  * [Twitter (coming soon!)](https://github.com/angel-dart/auth_twitter)
+  * [Twitter](https://github.com/angel-dart/auth_twitter)
