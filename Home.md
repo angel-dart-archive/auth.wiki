@@ -4,7 +4,10 @@
 
 ```dart
 // Of course, create an instance.
-var auth = new AngelAuth();
+//
+// A `jwtKey` is not required, but without a pre-established secret,
+// JWT's will automatically be invalidated whenever the server restarts.
+var auth = new AngelAuth(jwtKey: 'MY_SECRET');
 
 // The following two functions de/serialize a user from a JWT.
 auth.serializer = (user) async => serializeUserToId();
