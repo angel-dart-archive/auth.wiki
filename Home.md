@@ -7,7 +7,13 @@
 //
 // A `jwtKey` is not required, but without a pre-established secret,
 // JWT's will automatically be invalidated whenever the server restarts.
-var auth = new AngelAuth(jwtKey: 'MY_SECRET');
+//
+// If your `allowCookie` is `true` (`true` by default), then JWT's can also be carried within
+// a `token` cookie. This can be annoying during the development stage, as it is difficult to remove
+// cookies from Dartium.
+//
+// By convention, try to avoid cookies and session use whenever possible.
+var auth = new AngelAuth(jwtKey: 'MY_SECRET', allowCookie: false);
 
 // The following two functions de/serialize a user from a JWT.
 auth.serializer = (user) async => serializeUserToId();
