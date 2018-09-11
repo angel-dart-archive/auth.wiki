@@ -1,4 +1,4 @@
-`angel_auth` is a port of Passport to the Angel Framework.
+`angel_auth` is, in many ways, a port of Passport to the Angel Framework.
 
 ## Usage
 
