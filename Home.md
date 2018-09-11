@@ -20,7 +20,7 @@ auth.serializer = (user) async => serializeUserToId();
 auth.deserializer = (id) async => deserializeUserFromId();
 
 // Strategies are used to implement authentication methods
-auth.strategies.add(new LocalAuthStrategy((username, password) async {
+auth.strategies.add['local'] = new LocalAuthStrategy((username, password) async {
   return await findCorrespondingUser(username, password);
 });
 
